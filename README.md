@@ -1,16 +1,33 @@
-## Hi there 👋
+ Hi, I'm Swadah 👋
 
-<!--
-**Swadah1/Swadah1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ Junior Web Developer | Building Web Applications & SaaS Products
 
-Here are some ideas to get you started:
+I'm a developer focused on learning, building, and improving through real-world projects. I enjoy turning ideas into practical software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ 🚀 About Me
+
+- 💻 Learning and building with JavaScript and React.
+- 🌱 Exploring TypeScript and backend development.
+- 🗄️ Working with PostgreSQL and Supabase.
+- 🔭 Building practical web applications and SaaS projects.
+- 🎯 Working towards becoming an independent Full-Stack Developer.
+- 🤝 Open to freelance opportunities and collaboration.
+
+ 🛠️ Technologies & Tools
+
+- **Languages:** JavaScript, TypeScript, HTML, CSS
+- **Frontend:** React
+- **Backend & Database:** Supabase, PostgreSQL
+- **Tools:** Git, GitHub, VS Code
+
+ 📌 Featured Projects
+
+- **StockFlow** — Inventory Management SaaS (in development).
+
+ 📫 Connect With Me
+
+- GitHub: [@Swadah1](https://github.com/Swadah1)
+
+---
+
+⭐ Always learning. Always building. Always improving.
