@@ -15,10 +15,9 @@ I'm a developer focused on learning, building, and improving through real-world 
 
  🛠️ Technologies & Tools
 
-- **Languages:** JavaScript, TypeScript, HTML, CSS
-- **Frontend:** React
-- **Backend & Database:** Supabase, PostgreSQL
-- **Tools:** Git, GitHub, VS Code
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,react,html,css,postgres,supabase,git,github,vscode" />
+</p>
 
  📌 Featured Projects
 
