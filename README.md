@@ -27,6 +27,18 @@ I'm a developer focused on learning, building, and improving through real-world 
 
 - GitHub: [@Swadah1](https://github.com/Swadah1)
 
----
+
 
 ⭐ Always learning. Always building. Always improving.
+
+### 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Swadah1&show_icons=true&theme=tokyonight)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Swadah1&layout=compact&theme=tokyonight)
+
+### 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Swadah1&theme=tokyonight)
